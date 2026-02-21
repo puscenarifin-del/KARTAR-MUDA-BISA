@@ -1,0 +1,7 @@
+{
+  "name": "KARI-B - Karang Taruna Muda Bisa",
+  "description": "Platform manajemen database anggota dan SK Karang Taruna Kota Surabaya dengan fitur QR Code, ID Digital, dan validasi SK otomatis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

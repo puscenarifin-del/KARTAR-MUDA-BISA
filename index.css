@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+.bg-gradient-kartar {
+  background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #fbbf24 100%);
+}
